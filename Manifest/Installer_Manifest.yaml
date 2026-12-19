@@ -203,3 +203,27 @@ Packages:
       - Age Rating icons converted to PNGs with native WPF border backgrounds
       - Disabled select Playnite settings that conflict with Mythos layout
       - Removed significant amounts of residual code and unused files
+  - Version: 2.1
+    RequiredApiVersion: 2.9.0
+    ReleaseDate: 2026-12-18
+    PackageUrl: https://github.com/bansakai/Mythos/releases/download/2.1/Mythos_9f42c1a7-6d8e-4b3f-b0a2-7e9c5d3f18a4_2_1.pthm
+    Changelog: 
+      - Re-implemented global progress notification with new design
+      - Added configurable Details Overview width
+      - Added fallback for image background when ExtraMetadataLoader is not installed
+      - Add Tags label to editable terminology
+      - Reduced font size of HLTB time data
+      - Minor changes to sidebar item margin
+      - Improved Grid View scrolling performance on large libraries, credit: yabo-san
+      - Added padding to bottom of Grid View to allow scrolling past zoom slider
+      - Fixed darken uninstalled games overlay from breaching corner mask in Grid View
+      - Slightly tweaked design of floating zoom slider in Grid View
+      - Added a gradient fade to top of Grid View; removed bottom gradient
+      - Removed bottom gradient from Details List
+      - Added option to increase top margin of logos in Details View for when game title is enabled
+      - Fixed Details List scrollbar overlapping game entries
+      - Further streamlined corner radii for 20px window borders
+      - Added some additional niche settings to ThemeModifier
+      - Reverted redundant Game Title visibility logic back to Playnite settings
+      - Added the ability to hide the Grid zoom slider via ThemeModifier
+      - Added link icon for "RPCS3 Wiki"
