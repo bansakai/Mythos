@@ -47,6 +47,7 @@ The Steam Links Bar displays all Steam client links directly below the game's im
 - **HowLongToBeat:** [HowLongToBeat](https://playnite.link/addons.html#playnite-howlongtobeat-plugin) extension.
 - **Convert Links:** [Link Utilities](https://playnite.link/addons.html#LinkUtilties_f692b4bb-238d-4080-ae76-4aaefde6f7a1) extension.
 - **Sidebar Icons:** [Filter Presets Quick Launcher](https://playnite.link/addons.html#FilterPresetsQuickLauncher_ef9df36c-24c2-418c-8468-eed95a09d950) extension.
+- **Grid Layout:** [AutoGrid](https://playnite.link/addons.html#Autogrid_7F3E9B82) extension.
 <br><br>
 ## Recommended Fonts
 - **Icon Font:** [Microsoft's Fluent Icons](https://aka.ms/SegoeFluentIcons). `Required for Windows 10`
