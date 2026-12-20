@@ -214,7 +214,7 @@ Packages:
       - Add Tags label to editable terminology
       - Reduced font size of HLTB time data
       - Minor changes to sidebar item margin
-      - Improved Grid View scrolling performance on large libraries, credit: yabo-san
+      - Improved Grid View scrolling performance on large libraries
       - Added padding to bottom of Grid View to allow scrolling past zoom slider
       - Fixed darken uninstalled games overlay from breaching corner mask in Grid View
       - Slightly tweaked design of floating zoom slider in Grid View
